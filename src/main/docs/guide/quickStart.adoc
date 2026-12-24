@@ -9,3 +9,6 @@ dependency:micronaut-reactor-http-client[groupId="io.micronaut.reactor"]
 To use the Reactor variation of the Micronaut HTTP client inject the api:reactor.http.client.ReactorHttpClient[] interface (or one the other variants). For example:
 
 snippet::io.micronaut.reactor.docs.HeadlineClient[tags="imports,class"]
+
+[.lang-typescript]
+NOTE: The operators of Reactor are not declared in TypeScript: `await` a `Mono` and read a `Flux` with `for await`. The `HttpClient` of Micronaut is used in the same way, so a TypeScript application that only needs an HTTP client can do without this module.
