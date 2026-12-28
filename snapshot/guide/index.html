@@ -352,7 +352,7 @@ class HeadlineClient {
 
     fun events(server: URI): Flux&lt;String&gt; =
         sseClient.eventStream(HttpRequest.GET&lt;Any&gt;(server.resolve("/headlines/events")), String::class.java)
-            .map { it.data }
+            .map { checkNotNull(it.data) }
 
     fun stream(server: URI): Flux&lt;Map&lt;String, Any&gt;&gt; =
         streamingClient.jsonStream(HttpRequest.GET&lt;Any&gt;(server.resolve("/headlines/stream")))
