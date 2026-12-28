@@ -1,7 +1,7 @@
 [versions]
 micronaut = "5.3.3"
 micronaut-serde = "3.2.6"
-micronaut-tracing = "8.3.0"
+micronaut-tracing = "8.4.0"
 micronaut-validation = "5.2.1"
 micronaut-platform = "5.2.9"
 micronaut-rxjava3 = "4.1.0"
